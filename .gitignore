@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+~$*.xlsx
+# keep real Part 1 data private if your trainer requires it:
+# Part_1_Data_Analytics/Excel/Banking_Risk_Analysis_Final.xlsx

@@ -1,0 +1,62 @@
+rule,record_type,record_id,detail
+R1 Payment far above amount due,Repayment_ID,R000011,"Paid ₹102,165 vs due ₹40,866"
+R1 Payment far above amount due,Repayment_ID,R000056,"Paid ₹38,255 vs due ₹21,253"
+R2 Negative payment amount,Repayment_ID,R000081,"Amount_Paid = -2,500"
+R3 Overdue more than 180 days,Repayment_ID,R000053,Overdue_Days = 331
+R3 Overdue more than 180 days,Repayment_ID,R000134,Overdue_Days = 184
+R3 Overdue more than 180 days,Repayment_ID,R000276,Overdue_Days = 367
+R3 Overdue more than 180 days,Repayment_ID,R000462,Overdue_Days = 542
+R3 Overdue more than 180 days,Repayment_ID,R000622,Overdue_Days = 313
+R3 Overdue more than 180 days,Repayment_ID,R000769,Overdue_Days = 422
+R3 Overdue more than 180 days,Repayment_ID,R000842,Overdue_Days = 387
+R3 Overdue more than 180 days,Repayment_ID,R000899,Overdue_Days = 220
+R3 Overdue more than 180 days,Repayment_ID,R000949,Overdue_Days = 449
+R3 Overdue more than 180 days,Repayment_ID,R001065,Overdue_Days = 378
+R3 Overdue more than 180 days,Repayment_ID,R001322,Overdue_Days = 572
+R3 Overdue more than 180 days,Repayment_ID,R001872,Overdue_Days = 275
+R3 Overdue more than 180 days,Repayment_ID,R001900,Overdue_Days = 576
+R3 Overdue more than 180 days,Repayment_ID,R001973,Overdue_Days = 217
+R3 Overdue more than 180 days,Repayment_ID,R001984,Overdue_Days = 473
+R3 Overdue more than 180 days,Repayment_ID,R002514,Overdue_Days = 321
+R3 Overdue more than 180 days,Repayment_ID,R002607,Overdue_Days = 273
+R3 Overdue more than 180 days,Repayment_ID,R002610,Overdue_Days = 217
+R3 Overdue more than 180 days,Repayment_ID,R002705,Overdue_Days = 243
+R3 Overdue more than 180 days,Repayment_ID,R002903,Overdue_Days = 278
+R3 Overdue more than 180 days,Repayment_ID,R002905,Overdue_Days = 594
+R3 Overdue more than 180 days,Repayment_ID,R003780,Overdue_Days = 627
+R3 Overdue more than 180 days,Repayment_ID,R004046,Overdue_Days = 382
+R3 Overdue more than 180 days,Repayment_ID,R004368,Overdue_Days = 377
+R3 Overdue more than 180 days,Repayment_ID,R004564,Overdue_Days = 350
+R3 Overdue more than 180 days,Repayment_ID,R004606,Overdue_Days = 365
+R3 Overdue more than 180 days,Repayment_ID,R004679,Overdue_Days = 229
+R3 Overdue more than 180 days,Repayment_ID,R004981,Overdue_Days = 224
+R3 Overdue more than 180 days,Repayment_ID,R005033,Overdue_Days = 545
+R3 Overdue more than 180 days,Repayment_ID,R005042,Overdue_Days = 270
+R3 Overdue more than 180 days,Repayment_ID,R005115,Overdue_Days = 215
+R3 Overdue more than 180 days,Repayment_ID,R005142,Overdue_Days = 287
+R3 Overdue more than 180 days,Repayment_ID,R005253,Overdue_Days = 421
+R3 Overdue more than 180 days,Repayment_ID,R005302,Overdue_Days = 362
+R3 Overdue more than 180 days,Repayment_ID,R005598,Overdue_Days = 185
+R3 Overdue more than 180 days,Repayment_ID,R005856,Overdue_Days = 214
+R3 Overdue more than 180 days,Repayment_ID,R005888,Overdue_Days = 202
+R3 Overdue more than 180 days,Repayment_ID,R006424,Overdue_Days = 457
+R3 Overdue more than 180 days,Repayment_ID,R006470,Overdue_Days = 208
+R3 Overdue more than 180 days,Repayment_ID,R007088,Overdue_Days = 457
+R3 Overdue more than 180 days,Repayment_ID,R007102,Overdue_Days = 414
+R3 Overdue more than 180 days,Repayment_ID,R007625,Overdue_Days = 524
+R3 Overdue more than 180 days,Repayment_ID,R007634,Overdue_Days = 249
+R3 Overdue more than 180 days,Repayment_ID,R007808,Overdue_Days = 224
+R3 Overdue more than 180 days,Repayment_ID,R008042,Overdue_Days = 372
+R3 Overdue more than 180 days,Repayment_ID,R008097,Overdue_Days = 403
+R3 Overdue more than 180 days,Repayment_ID,R008562,Overdue_Days = 252
+R3 Overdue more than 180 days,Repayment_ID,R008775,Overdue_Days = 256
+R3 Overdue more than 180 days,Repayment_ID,R008784,Overdue_Days = 238
+R3 Overdue more than 180 days,Repayment_ID,R008824,Overdue_Days = 219
+R3 Overdue more than 180 days,Repayment_ID,R008870,Overdue_Days = 544
+R3 Overdue more than 180 days,Repayment_ID,R008960,Overdue_Days = 475
+R3 Overdue more than 180 days,Repayment_ID,R009067,Overdue_Days = 478
+R3 Overdue more than 180 days,Repayment_ID,R009171,Overdue_Days = 224
+R3 Overdue more than 180 days,Repayment_ID,R009884,Overdue_Days = 286
+R5 Status 'Paid' but paid less than due,Repayment_ID,R000081,"Paid ₹-2,500 vs due ₹53,475"
+R6 Loan amount unusually high for Education Loan,Loan_ID,L0008,"Loan_Amount ₹95,000,000 vs typical upper bound ₹5,500,500"
+R7 EMI x tenure is less than the loan amount,Loan_ID,L0008,Total EMIs do not cover the principal
